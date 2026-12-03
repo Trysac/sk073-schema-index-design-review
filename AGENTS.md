@@ -29,9 +29,9 @@ OSV-Scanner over `pom.xml`. It stops at the first failure.
 | `src/test/resources/fixtures/` | Optional fixtures and golden files used by tests. |
 | `scripts/` | The single definition of the quality gates (`Check.java`) and the factory's dependency tool. |
 | `docs/` | Architecture, decisions (ADRs), testing, security, project record, stack. |
-| `fabrica.json` | Install and check commands used by the factory and CI. |
+| `fabrica.json` | Install and check commands used by the factory and local validation. |
 | `docs-manifest.json` | Documentation files the docs gate requires. |
-| `.github/` | CI wrapper and Dependabot configuration. |
+| `.github/` | Dependabot configuration (no GitHub Actions; validated locally). |
 
 ## Conventions
 
