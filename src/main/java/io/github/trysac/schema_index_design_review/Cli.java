@@ -18,8 +18,10 @@ import java.util.Set;
  */
 public final class Cli {
   private static final String USAGE =
-      "usage: schemarev scan --ddl FILE --queries FILE [--format json|md]\n"
-          + "       schemarev rules [--format json|md]\n";
+      """
+          usage: schemarev scan --ddl FILE --queries FILE [--format json|md]
+                 schemarev rules [--format json|md]
+          """;
   private static final long MAX_BYTES = 2_000_000L;
 
   private Cli() {}
