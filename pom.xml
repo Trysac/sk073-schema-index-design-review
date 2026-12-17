@@ -38,7 +38,7 @@
     <!-- CI-only conformance tier: tests tagged @Tag("conformance") are excluded unless scripts/Check.java runs
          with FABRICA_CI=1, which replaces this value. -->
     <fabrica.excludedGroups>conformance</fabrica.excludedGroups>
-    <errorprone.version>2.53.0</errorprone.version>
+    <errorprone.version>2.54.0</errorprone.version>
     <google-java-format.version>1.24.0</google-java-format.version>
   </properties>
 
@@ -118,7 +118,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <configuration>
           <excludedGroups>${fabrica.excludedGroups}</excludedGroups>
           <failIfNoTests>true</failIfNoTests>
